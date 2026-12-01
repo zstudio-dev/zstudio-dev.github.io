@@ -2,5 +2,6 @@
   "codes": [
     {"h": "9d43282fe799a86596ce76be89f678c70051ecce2fe9f5ff3433c272d0d93a19", "shards": 250, "until": "2027-12-31"},
     {"h": "b3e87dd51639fd0eff720b1fbcf361c770f5ff9d19a21648435158e5abeb24d4", "shards": 500, "until": "2027-03-31"}
+    { "h": "4245eb2417622a51a14fa0db279abf2329b5a1d2450f1bc3230d206231dc4a02", "shards": 1000, "until": "2026-12-31" }
   ]
 }
