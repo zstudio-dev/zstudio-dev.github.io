@@ -5,6 +5,7 @@
     { "h": "4245eb2417622a51a14fa0db279abf2329b5a1d2450f1bc3230d206231dc4a02", "shards": 1000, "until": "2026-12-31" },
     { "h": "754e28aa476766813715a56783f4dfdb3188b4e00f2ffcba3d56683940f0b5e7", "shards": 250, "until": "2026-12-31", "style": "sakura" },
     { "h": "0c2f1aad8fed3a0a64948719ed95f875702739e141a6b35ff8e8143613ee00bc", "shards": 1000, "until": "2026-12-31", "style": "all" },
-    { "h": "8bf0404d0d96c9103f25b212cded4c75b5c04c6fced27fa9179f35e68bcf9983", "shards": 1000, "until": "2027-01-01", "style": "frost" }
+    { "h": "8bf0404d0d96c9103f25b212cded4c75b5c04c6fced27fa9179f35e68bcf9983", "shards": 1000, "until": "2027-01-01", "style": "frost" },
+    { "h": "128601bf9e6811e6995db4a9a3b7e591e3c0766481b0eff374aa11406c9cd63c", "shards": 300, "until": "2027-01-01", "style": "royal" }
   ]
 }
