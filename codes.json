@@ -8,6 +8,6 @@
     { "h": "8bf0404d0d96c9103f25b212cded4c75b5c04c6fced27fa9179f35e68bcf9983", "shards": 1000, "until": "2027-01-01", "style": "frost" },
     { "h": "128601bf9e6811e6995db4a9a3b7e591e3c0766481b0eff374aa11406c9cd63c", "shards": 3000, "until": "2027-01-01", "style": "royal" },
     { "h": "cafd4b78e017078404d35529739503f76dcbf4265c71b1f2c0b7baacbbac1fbc", "shards": 3000, "until": "2027-01-09", "style": "abyss" },
-    { "h": "510f6bf8a919957ffc6513e021d001ecc451f480db57cf0b085bc57e48ea584a", "shards": 3000, "until": "2027-01-09", "style": "sakura" },
+    { "h": "510f6bf8a919957ffc6513e021d001ecc451f480db57cf0b085bc57e48ea584a", "shards": 3000, "until": "2027-01-09", "style": "sakura" }
   ]
 }
