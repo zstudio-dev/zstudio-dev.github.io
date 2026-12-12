@@ -10,6 +10,7 @@
     { "h": "cafd4b78e017078404d35529739503f76dcbf4265c71b1f2c0b7baacbbac1fbc", "shards": 3000, "until": "2027-01-09", "style": "abyss" },
     { "h": "510f6bf8a919957ffc6513e021d001ecc451f480db57cf0b085bc57e48ea584a", "shards": 3000, "until": "2027-01-09", "style": "sakura" },
     { "h": "2d1122b942d7ae95280ce247d58180038572e58545c19710ae4e79834b73f4f7", "shards": 2500, "until": "2027-01-11", "style": "sakura" },
-    { "h": "645eb4c63fb8f95c0b52d37c88db7fe2b2bbfeefacc878b396d7541e8678d92f", "shards": 2000, "until": "2027-01-11", "style": "abyss" }
+    { "h": "645eb4c63fb8f95c0b52d37c88db7fe2b2bbfeefacc878b396d7541e8678d92f", "shards": 2000, "until": "2027-01-11", "style": "abyss" },
+    { "h": "9853993a1d21815371124967646e5563dadfba1ad5cd58aaa125eaaf8002f9ab", "shards": 2000, "until": "2027-01-11", "style": "frost" }
   ]
 }
